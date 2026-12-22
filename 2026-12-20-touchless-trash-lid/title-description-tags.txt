@@ -1,0 +1,14 @@
+TITLE:
+Touchless Trash Lid with Arduino | Techexperiment
+
+DESCRIPTION:
+Build a touchless trash lid with an Arduino, an HC-SR04 ultrasonic sensor and a small servo. Wave your hand and the lid opens.
+
+Parts: Arduino Uno, HC-SR04, micro servo, jumper wires, small box.
+Safety: use USB power only. Big servos need their own supply. Tune the servo angles to your lid.
+New build every day on Techexperiment.
+
+#arduino #diy #electronics #shorts #maker
+
+TAGS:
+arduino project, touchless trash can, ultrasonic sensor, HC-SR04, servo motor, diy electronics, arduino diy, techexperiment
