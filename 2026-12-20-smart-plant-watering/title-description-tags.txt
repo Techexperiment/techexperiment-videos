@@ -1,0 +1,17 @@
+TITLE:
+Smart Plant Watering System with Arduino | Techexperiment
+
+DESCRIPTION:
+Build a smart plant watering system. A soil moisture sensor tells the Arduino when the soil is dry, and a relay switches a small pump to water the plant.
+
+Parts: Arduino Uno, capacitive soil moisture sensor, 5V relay module, mini submersible pump with tube, 4xAA battery pack, pot with plant, jar of water.
+
+Safety: low voltage only. Never switch mains power with this relay. Keep the Arduino, relay and batteries away from water. Power off before changing wires. Pin order on sensors and relays differs, so read the labels on yours.
+Calibrate the dry limit in the code for your own sensor.
+
+New build every day on Techexperiment.
+
+#arduino #plantwatering #diy #electronics #automation #maker
+
+TAGS:
+arduino plant watering, automatic plant watering, soil moisture sensor, arduino relay, water pump arduino, diy electronics, smart garden, arduino project, techexperiment
