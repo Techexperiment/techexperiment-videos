@@ -1,0 +1,13 @@
+TITLE:
+Reaction Timer Game with Arduino | Techexperiment
+
+DESCRIPTION:
+Build a reaction timer game with an Arduino, a push button, an LED and a 220 ohm resistor. The LED lights up, you press the button, and the time shows in the Serial Monitor.
+
+Safety: use USB power only. Don't press early!
+New build every day on Techexperiment.
+
+#arduino #game #diy #shorts #electronics
+
+TAGS:
+arduino game, reaction timer, arduino button, INPUT_PULLUP, serial monitor, diy electronics, arduino project, techexperiment
