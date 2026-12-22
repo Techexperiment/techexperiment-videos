@@ -1,0 +1,13 @@
+TITLE:
+Auto Night Light: Arduino LDR + LED | Techexperiment
+
+DESCRIPTION:
+Build a night light that glows brighter as the room gets darker, using an Arduino, an LDR, a 10k resistor, a 220 ohm resistor and an LED.
+
+Safety: use USB power only. The LED's long leg is plus.
+New build every day on Techexperiment.
+
+#arduino #ldr #diy #shorts #electronics
+
+TAGS:
+arduino night light, LDR sensor, automatic light, arduino analogRead, PWM LED, diy electronics, arduino beginner project, techexperiment
