@@ -1,0 +1,5 @@
+Teach Your Box a Secret Knock (Arduino Part 3)
+
+Set your own rhythm and let the Arduino time the gaps between knocks. The right rhythm opens the latch and the wrong one stays locked in our animated demo (illustration). This is a fun project, not a real safe, so keep nothing important inside. The full code is in our long video.
+
+#Arduino #SecretKnock #DIYElectronics #Techexperiment #shorts
