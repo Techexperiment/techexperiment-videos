@@ -1,0 +1,5 @@
+Build a Secret Knock Lock Box with Arduino
+
+Build a box that unlocks to your own knock rhythm using an Arduino Uno, piezo disc, SG90 servo and two LEDs. Every wire, assembly step and code block is shown, with a check step before switching on. It is a fun low-voltage project, not a real safe, and the demo is an animated illustration.
+
+#Arduino #DIYElectronics #SecretKnock #Techexperiment
