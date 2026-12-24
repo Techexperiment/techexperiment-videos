@@ -1,0 +1,5 @@
+Make an Arduino Servo Latch for a Knock Box (Part 2)
+
+Add an SG90 servo latch and two LEDs to the knock box, with every wire shown. If the Arduino restarts when the servo moves, give the servo its own 5 V supply and join the grounds. Ask an adult to help with cutting and hot glue. The demo is an animated illustration.
+
+#Arduino #Servo #DIYElectronics #Techexperiment #shorts
