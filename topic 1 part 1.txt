@@ -1,0 +1,4 @@
+Build a Too-Close-to-Screen Alarm with Arduino
+
+See how to build a desk reminder that beeps when you stay too close to your screen, using an Arduino Uno, an HC-SR04 sensor and a passive buzzer. Every wire is shown one at a time, with the code explained. Unplug USB while wiring and check each connection before switching on; the demo is an animated illustration.
+#arduino #electronics #diyelectronics #techexperiment #shorts
