@@ -1,0 +1,5 @@
+Build a Box That Hears Your Knock (Arduino Part 1)
+
+Start the secret knock lock box by wiring a piezo disc to an Arduino Uno, one wire at a time. See the short code that reads each knock. Knock gently on the table and do not hit the disc directly. The demo is an animated illustration.
+
+#Arduino #DIYElectronics #Techexperiment #Piezo #shorts
