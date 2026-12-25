@@ -1,0 +1,4 @@
+Mini Sun Tracker Part 2: All 13 Connections
+
+Wire two light sensors and a servo to an Arduino Uno, one connection at a time. Keep USB unplugged while wiring and check each wire before switching on. Drawn illustrations with an AI voiceover.
+#Arduino #DIYElectronics #SunTracker #Techexperiment #shorts

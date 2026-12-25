@@ -1,0 +1,4 @@
+Mini Sun Tracker Part 3: The Arduino Code
+
+The code compares two light sensors and turns the servo toward the brighter side. The demo at the end is an animation, not a hardware test. Drawn illustrations with an AI voiceover.
+#Arduino #DIYElectronics #SunTracker #Techexperiment #shorts

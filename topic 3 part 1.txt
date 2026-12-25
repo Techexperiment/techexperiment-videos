@@ -1,0 +1,4 @@
+Mini Sun Tracker Part 1: Parts and Body
+
+Build a small panel that turns toward the light, starting with the parts and the body. The panel is a card stand-in and makes no electricity. Visuals are drawn illustrations with an AI voiceover.
+#Arduino #DIYElectronics #SunTracker #Techexperiment #shorts

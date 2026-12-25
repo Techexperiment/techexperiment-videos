@@ -1,0 +1,4 @@
+Build an Arduino Sun Tracker: Parts, Wiring and Code
+
+A full build guide for a mini light-following panel with an Arduino Uno, two light sensors and one servo. It covers assembly, all 13 connections, the code and safety checks. The visuals are drawn illustrations with an AI voiceover, and the demo is an animation.
+#Arduino #DIYElectronics #SunTracker #Techexperiment
