@@ -1,0 +1,4 @@
+Build a Mini Radar Turret: Parts and Assembly
+
+Meet the parts for an Arduino radar turret that scans and points at the nearest object. Part 1 shows the drawn parts and four assembly steps. Visuals are illustrations with an AI voiceover.
+#Arduino #DIYElectronics #Radar #Techexperiment #shorts

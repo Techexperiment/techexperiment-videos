@@ -1,0 +1,4 @@
+Build an Arduino Radar Turret That Finds Objects
+
+A full build of a mini turret with an Arduino Uno, HC-SR04 sensor and SG90 servo that scans, then points at the nearest object. It shows the parts, assembly, all 14 connections, the code, safety checks and troubleshooting. Visuals are drawn illustrations with an AI voiceover, and the demo is an animation.
+#Arduino #DIYElectronics #Radar #Techexperiment

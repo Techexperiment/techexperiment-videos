@@ -1,0 +1,4 @@
+Arduino Radar Turret Wiring: All 14 Connections
+
+Wire the sensor, servo, LED and buzzer one connection at a time. Keep the USB cable unplugged while you work. Visuals are illustrations with an AI voiceover.
+#Arduino #Wiring #DIYElectronics #Techexperiment #shorts

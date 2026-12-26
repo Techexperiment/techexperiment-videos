@@ -1,0 +1,4 @@
+This Radar Turret Points at the Closest Object
+
+See the Arduino code, check every wire, then watch the turret scan and point in an animated demo. The demo is an illustration, not real footage.
+#Arduino #ArduinoCode #DIYProject #Techexperiment #shorts
