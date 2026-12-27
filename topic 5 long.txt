@@ -1,0 +1,5 @@
+Left the fridge open? Let's build a nagging door alarm
+
+This AI-generated animation walks through the parts, assembly, all 8 wires and the code for an Arduino fridge door alarm that beeps after 20 seconds. Keep the board outside the fridge and away from water, unplug before wiring, and keep small magnets away from children. It is a reminder and not a food safety device, and the demo is an illustration, not real hardware.
+
+#Arduino #DIYElectronics #SmartHome #Techexperiment

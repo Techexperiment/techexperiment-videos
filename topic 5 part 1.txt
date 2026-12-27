@@ -1,0 +1,5 @@
+Fridge left open again? Build an alarm that nags you
+
+An AI-generated animation showing how to build a fridge door alarm with an Arduino Uno, a magnetic door sensor, a piezo buzzer and an LED. Unplug USB while wiring, keep all electronics outside the fridge and away from water, and check every wire before switching on. The demo is an illustration, not footage of real hardware.
+
+#Arduino #DIYElectronics #Techexperiment #shorts
