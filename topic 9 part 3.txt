@@ -1,0 +1,5 @@
+Water tank overflowing? Build a one-transistor alarm
+
+A BC547 transistor, two steel probes and a buzzer warn you when water reaches the top. No code and no microcontroller. Use a battery only and keep the probes away from mains and pump wiring.
+
+#shorts #electronics #bc547 #diyprojects #techexperiment

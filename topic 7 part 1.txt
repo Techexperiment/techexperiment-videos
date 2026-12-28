@@ -1,0 +1,5 @@
+My 20-second hand wash timer with Arduino
+
+Hands washed in three seconds? This little Arduino traffic light counts twenty seconds with red, yellow and green, then beeps. Follow every wire one at a time and keep the electronics away from water.
+
+#shorts #arduino #diyelectronics #handwashing #techexperiment

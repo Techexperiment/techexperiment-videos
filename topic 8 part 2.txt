@@ -1,0 +1,5 @@
+I got tired of shouting dinner is ready, so I planned this
+
+An ESP32 makes its own Wi-Fi network, and one tap on your phone blinks a light and beeps a buzzer. No internet needed. Change the example password before you use it.
+
+#shorts #esp32 #diyelectronics #smarthome #techexperiment
