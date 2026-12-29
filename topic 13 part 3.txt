@@ -1,0 +1,5 @@
+Power cut again? This light switches itself on
+
+A small relay holds the light off while a USB charger has power, then lets a battery LED turn on when the power fails. No microcontroller and no code. Never open the charger, because mains voltage can kill.
+
+#relay #electronics #poweroutage #shorts
