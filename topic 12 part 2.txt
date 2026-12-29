@@ -1,0 +1,5 @@
+Too lazy to get up: my phone switches this lamp
+
+A NodeMCU ESP8266 makes its own Wi-Fi, and one web button switches a short 5 volt LED strip. No internet needed. Check your transistor's leg order, and never use this circuit with a mains lamp.
+
+#esp8266 #nodemcu #diyelectronics #shorts
