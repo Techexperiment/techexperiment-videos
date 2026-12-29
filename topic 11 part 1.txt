@@ -1,0 +1,5 @@
+Nobody saw my sign, so I made these lights run
+
+Four LEDs chase toward a table sign, and a knob sets how fast they go. Built with an Arduino Uno, four 220 ohm resistors and a 10k knob. Unplug the board while you wire it.
+
+#arduino #diyelectronics #ledproject #shorts
