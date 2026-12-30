@@ -1,0 +1,5 @@
+Too Hot or Too Cold? Build This Arduino Comfort Light
+
+Three LEDs show how your room feels: blue for cold, green for comfy, red for hot. Built with an Arduino Uno, a TMP36 sensor and three 220 ohm resistors. The demo is an animated illustration.
+
+#shorts #arduino #diyelectronics #techexperiment
