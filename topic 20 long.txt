@@ -1,0 +1,5 @@
+Power Cut? Turn a Plastic Bottle Into a 2-Level Lamp
+
+Build a hands-free lamp from a plastic bottle, cardboard, four white LEDs and three AA cells, with two brightness levels. Every step and wire is shown one at a time. The demo is an animated illustration, not a hardware test.
+
+#diy #electronics #recycling #techexperiment
