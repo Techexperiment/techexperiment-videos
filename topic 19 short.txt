@@ -1,0 +1,5 @@
+Drivers Can't See You? Build This Blinking Bike Light
+
+A blinking tail light made with a 555 timer, two red LEDs and a 9V battery, with no code. Follow it wire by wire. It is an extra light, so keep your proper bike light too. The demo is an animated illustration.
+
+#shorts #electronics #555timer #diy #techexperiment
