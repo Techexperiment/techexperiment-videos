@@ -1,0 +1,5 @@
+Everyone Counts Differently on New Year's Eve, So I Built This
+
+A Raspberry Pi Pico countdown with three lights and a buzzer: press once and the lights go out one by one. See every wire and the code, then an animated demo.
+
+#shorts #raspberrypipico #newyear #diyelectronics #techexperiment
