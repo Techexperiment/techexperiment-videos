@@ -1,0 +1,5 @@
+IR Stair Lights With Arduino: No Switch Needed
+
+Dark stairs and the switch at the wrong end? This small model lights the steps one by one when a hand comes near, upward from the bottom and downward from the top. See the parts, every wire, and the code. Keep it low voltage and never connect it to mains.
+
+#shorts #arduino #diyelectronics #stairlights #techexperiment
