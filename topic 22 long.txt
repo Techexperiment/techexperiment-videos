@@ -1,0 +1,5 @@
+Cardboard Bird Feeder With a Light That Says Refill Me
+
+Build a feeder from a carton, cardboard, foil and a rubber band, with a red light that is designed to switch on when the seed runs low. No code or microcontroller is needed. Includes the assembly steps, all four connections, tuning tips and safety notes.
+
+#diy #birdfeeder #cardboardcraft #simpleelectronics #techexperiment
